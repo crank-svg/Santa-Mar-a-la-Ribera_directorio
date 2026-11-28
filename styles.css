@@ -347,3 +347,129 @@ ul {
         display: none; /* Hide arrows on mobile */
     }
 }
+
+/* =========================================
+   6. FOOTER
+   ========================================= */
+.site-footer {
+    background-color: #1c1d1f; /* Dark gray/black background */
+    color: #d1d7dc; /* Light gray text */
+    padding: 60px 24px 20px 24px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    max-width: 1340px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Brand Column specifically gets a bit more width */
+.footer-column.brand-col {
+    flex: 2;
+    max-width: 400px;
+}
+
+.footer-column h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.footer-column h4 {
+    color: #ffffff;
+    font-size: 16px;
+    margin-bottom: 16px;
+    font-weight: bold;
+}
+
+.footer-column p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    color: #d1d7dc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.footer-column ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Highlight the "Add your business" link */
+.highlight-link {
+    color: #5624d0 !important; /* Your brand purple */
+    font-weight: bold;
+}
+
+.highlight-link:hover {
+    color: #401b9c !important;
+}
+
+/* Social Media Icons */
+.social-links {
+    display: flex;
+    gap: 16px;
+}
+
+.social-links a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: opacity 0.2s ease;
+}
+
+.social-links a:hover {
+    opacity: 0.7;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+    max-width: 1340px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid #3e4143;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    color: #a1a6a9;
+}
+
+/* Responsive Design for Footer */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
