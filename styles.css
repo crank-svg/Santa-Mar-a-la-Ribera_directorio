@@ -372,7 +372,7 @@ ul {
    FOOTER (Terracotta Top & Gray Bottom)
    ========================================= */
 .site-footer {
-    background-color: #C85A17; /* Terracotta background */
+    background-color: #8A4313; /* Terracotta background */
     border-top: 1px solid #b04e12; /* Slightly darker terracotta border */
     /* Removed bottom padding so the gray bar sits flush */
     padding: 48px 24px 0 24px; 
@@ -464,7 +464,7 @@ ul {
 
 .social-links a:hover {
     background-color: #ffffff;
-    color: #C85A17; /* Icon turns terracotta on hover */
+    color: #8A4313; /* Icon turns terracotta on hover */
 }
 
 /* --- Footer Bottom Bar --- */
