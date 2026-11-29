@@ -127,7 +127,7 @@ ul {
     height: 480px;
     
     /* Replace the old URL with your new local image */
-    background-image: url('images/kiosco.jpg'); 
+    background-image: url('Images/kiosko.jpg'); 
    .image-credit {
     position: absolute;
     bottom: 8px;
