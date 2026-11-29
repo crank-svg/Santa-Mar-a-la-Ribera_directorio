@@ -128,11 +128,20 @@ ul {
     
     /* Replace the old URL with your new local image */
     background-image: url('images/kiosco.jpg'); 
+   .image-credit {
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+    font-size: 10px;
+    color: rgba(255, 255, 255, 0.7); /* White with slight transparency */
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.8); /* Makes it readable over the image */
+    z-index: 5;
+}
     
     background-size: cover;
     
     /* THIS CONTROLS YOUR FRAGMENT */
-    background-position: center center; 
+    background-position: 50% 20%; 
     
     display: flex;
     align-items: center;
