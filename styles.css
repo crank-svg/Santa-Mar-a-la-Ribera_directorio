@@ -163,11 +163,21 @@ ul {
 .promo-card {
     position: relative;
     z-index: 2; /* Sits above the overlay */
-    background-color: var(--white);
+    
+    /* 1. Translucent White Background (0.85 is 85% opaque, 15% transparent) */
+    background-color: rgba(255, 255, 255, 0.85); 
+    
+    /* 2. The Frosted Glass Effect (Blurs the image behind it) */
+    backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px); /* For Safari support */
+    
     padding: 32px 40px;
     max-width: 460px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.15);
     border-radius: 4px;
+    
+    /* Optional: Add a very subtle light border to make the edges pop */
+    border: 1px solid rgba(255, 255, 255, 0.3); 
 }
 
 .promo-card h1 {
