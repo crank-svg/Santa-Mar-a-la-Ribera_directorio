@@ -436,7 +436,7 @@ ul {
 
 /* Highlight Link */
 .highlight-link {
-    color: #5624d0 !important; 
+    color: #C85A17 !important; 
     font-weight: 600;
 }
 
@@ -460,7 +460,7 @@ ul {
 }
 
 .social-links a:hover {
-    background-color: #5624d0;
+    background-color: #C85A17;
     color: white;
 }
 
