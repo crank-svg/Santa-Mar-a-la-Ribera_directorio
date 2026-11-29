@@ -168,6 +168,9 @@ ul {
 }
 
 .btn-primary {
+    display: inline-block; /* Makes the link behave like a block/button */
+    text-align: center;
+    text-decoration: none; /* Removes the default link underline */
     background-color: var(--primary-color);
     color: var(--white);
     border: none;
@@ -181,6 +184,7 @@ ul {
 
 .btn-primary:hover {
     background-color: var(--primary-hover);
+    color: var(--white); /* Ensures text stays white on hover */
 }
 
 /* Hero Navigation Arrows */
