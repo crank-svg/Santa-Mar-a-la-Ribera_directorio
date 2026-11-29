@@ -125,10 +125,15 @@ ul {
     position: relative;
     width: 100%;
     height: 480px;
-    /* Replace this URL with your actual Santa María la Ribera image */
-    background-image: url('https://images.unsplash.com/photo-1512813195386-6cf811ad3542?q=80&w=1600&auto=format&fit=crop');
+    
+    /* Replace the old URL with your new local image */
+    background-image: url('images/kiosco.jpg'); 
+    
     background-size: cover;
-    background-position: center;
+    
+    /* THIS CONTROLS YOUR FRAGMENT */
+    background-position: center center; 
+    
     display: flex;
     align-items: center;
     padding: 0 48px;
