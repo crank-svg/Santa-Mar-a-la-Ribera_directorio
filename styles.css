@@ -27,6 +27,8 @@ body {
     background-color: var(--white);
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
+   overflow-x: hidden; /* <--- ADD THIS LINE */
+    width: 100%;
 }
 
 a {
@@ -484,25 +486,69 @@ ul {
 }
 
 /* =========================================
-   RESPONSIVE FOOTER (Mobile)
+   RESPONSIVE DESIGN (Mobile & Tablets)
    ========================================= */
 @media (max-width: 1024px) {
-    .footer-container {
-        /* Stack into 2 columns on tablets */
-        grid-template-columns: 1fr 1fr; 
+    .nav-right {
+        display: none; /* Hide right links on smaller screens */
     }
 }
 
 @media (max-width: 768px) {
-    .footer-container {
-        /* Stack into 1 column on phones */
-        grid-template-columns: 1fr; 
-        gap: 30px;
+    /* 1. Stack the navbar vertically */
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 16px;
+        gap: 16px;
+        align-items: center;
     }
     
-    .footer-bottom {
+    /* 2. Make the links wrap and center */
+    .nav-left {
         flex-direction: column;
-        text-align: center;
+        width: 100%;
         gap: 12px;
+        text-align: center;
+    }
+    
+    /* 3. Make the search bar full width and push it to the bottom */
+    .search-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+    }
+
+    /* 4. Fix the Hero Section padding so it fits the screen */
+    .hero-section {
+        height: auto;
+        min-height: 400px;
+        padding: 24px 16px; /* Reduce the large 48px padding */
+        justify-content: center; 
+    }
+
+    /* 5. Ensure the promo card doesn't overflow */
+    .promo-card {
+        padding: 24px;
+        max-width: 100%;
+        width: 100%;
+    }
+
+    .promo-card h1 {
+        font-size: 26px;
+    }
+
+    /* 6. Stack the bottom category cards */
+    .card-grid {
+        flex-direction: column;
+    }
+
+    .card {
+        height: 200px;
+        width: 100%;
+    }
+    
+    .left-arrow, .right-arrow {
+        display: none;
     }
 }
