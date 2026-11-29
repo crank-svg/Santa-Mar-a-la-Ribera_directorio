@@ -369,20 +369,20 @@ ul {
 }
 
 /* =========================================
-   FOOTER (Light Theme & Grid Aligned)
+   FOOTER (Terracotta Top & Gray Bottom)
    ========================================= */
 .site-footer {
-    background-color: #f7f9fa; /* Very light gray background */
-    border-top: 1px solid #d1d7dc; /* Divider line */
-    padding: 48px 24px 24px 24px;
+    background-color: #C85A17; /* Terracotta background */
+    border-top: 1px solid #b04e12; /* Slightly darker terracotta border */
+    /* Removed bottom padding so the gray bar sits flush */
+    padding: 48px 24px 0 24px; 
     margin-top: 60px;
-    color: #1c1d1f;
+    color: #ffffff; /* Default text is now white */
 }
 
 .footer-container {
     max-width: 1340px;
     margin: 0 auto;
-    /* CSS Grid creates perfect columns: 2 parts for brand, 1 part for each link column */
     display: grid;
     grid-template-columns: 2fr 1fr 1fr 1fr;
     gap: 40px;
@@ -391,25 +391,25 @@ ul {
 
 /* --- Typography & Links --- */
 .footer-column h3 {
-    font-size: 18px; /* Smaller heading */
+    font-size: 18px;
     font-weight: 700;
     margin-bottom: 12px;
-    color: #1c1d1f;
+    color: #ffffff; /* White heading */
 }
 
 .footer-column h4 {
     font-size: 14px;
-    text-transform: uppercase; /* Gives it a clean section header look */
+    text-transform: uppercase;
     letter-spacing: 0.5px;
     font-weight: 700;
     margin-bottom: 16px;
-    color: #6a6f73;
+    color: rgba(255, 255, 255, 0.8); /* Slightly muted white for subheadings */
 }
 
 .footer-column p {
-    font-size: 13px; /* Smaller paragraph text */
+    font-size: 13px;
     line-height: 1.6;
-    color: #6a6f73;
+    color: rgba(255, 255, 255, 0.9); /* Readable white */
     margin-bottom: 16px;
     max-width: 320px;
 }
@@ -426,20 +426,21 @@ ul {
 
 .footer-column ul li a {
     font-size: 13px;
-    color: #1c1d1f;
+    color: #ffffff;
     text-decoration: none;
     transition: color 0.2s ease;
 }
 
 .footer-column ul li a:hover {
-    color: #5624d0; /* Purple hover */
+    color: #f7f9fa;
     text-decoration: underline;
 }
 
 /* Highlight Link */
 .highlight-link {
-    color: #0000CD !important; 
-    font-weight: 600;
+    color: #ffffff !important; 
+    text-decoration: underline;
+    font-weight: 700;
 }
 
 /* --- Social Icons --- */
@@ -454,29 +455,34 @@ ul {
     justify-content: center;
     width: 32px;
     height: 32px;
-    background-color: #e3e8eb;
+    background-color: rgba(255, 255, 255, 0.2); /* Translucent white */
     border-radius: 50%;
-    color: #1c1d1f;
+    color: #ffffff;
     font-size: 14px;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .social-links a:hover {
-    background-color: #0E5A6D;
-    color: white;
+    background-color: #ffffff;
+    color: #C85A17; /* Icon turns terracotta on hover */
 }
 
 /* --- Footer Bottom Bar --- */
 .footer-bottom {
     max-width: 1340px;
     margin: 0 auto;
-    padding-top: 24px;
-    border-top: 1px solid #d1d7dc;
+    padding: 24px; /* Added full padding */
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Thin line */
     display: flex;
     justify-content: space-between;
     align-items: center;
     font-size: 12px;
-    color: #6a6f73;
+    color: #6a6f73; /* Dark gray text returns */
+    
+    /* The magic trick to stretch the light gray background full width */
+    background-color: #f7f9fa; 
+    box-shadow: 0 0 0 100vmax #f7f9fa; 
+    clip-path: inset(0 -100vmax);
 }
 
 .made-in {
