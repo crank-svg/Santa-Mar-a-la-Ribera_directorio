@@ -3,8 +3,8 @@
    ========================================= */
 :root {
     /* Brand Colors */
-    --primary-color: #C85A17; /* Terracotta */
-    --primary-hover: #A14812; /* Darker terracotta for hover */
+    --primary-color: #0E5A6D; /* petrol blue */
+    --primary-hover: #0A4352; /* deep petrol blue for hover */
     --text-dark: #1c1d1f;
     --text-light: #6a6f73;
     --bg-light: #f7f9fa;
@@ -436,7 +436,7 @@ ul {
 
 /* Highlight Link */
 .highlight-link {
-    color: #C85A17 !important; 
+    color: #0E5A6D !important; 
     font-weight: 600;
 }
 
@@ -460,7 +460,7 @@ ul {
 }
 
 .social-links a:hover {
-    background-color: #C85A17;
+    background-color: #0E5A6D;
     color: white;
 }
 
