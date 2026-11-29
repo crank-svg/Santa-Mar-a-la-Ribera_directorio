@@ -3,7 +3,7 @@
    ========================================= */
 :root {
     /* Brand Colors */
-    --primary-color: #00008B; /* dark blue */
+    --primary-color: #0000CD; /* dark blue */
     --primary-hover: #0A4352; /* deep petrol blue for hover */
     --text-dark: #1c1d1f;
     --text-light: #6a6f73;
@@ -438,7 +438,7 @@ ul {
 
 /* Highlight Link */
 .highlight-link {
-    color: #00008B !important; 
+    color: #0000CD !important; 
     font-weight: 600;
 }
 
