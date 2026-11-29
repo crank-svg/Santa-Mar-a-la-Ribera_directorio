@@ -3,8 +3,8 @@
    ========================================= */
 :root {
     /* Brand Colors */
-    --primary-color: #5624d0; /* Purple from your screenshot */
-    --primary-hover: #401b9c;
+    --primary-color: #C85A17; /* Terracotta */
+    --primary-hover: #A14812; /* Darker terracotta for hover */
     --text-dark: #1c1d1f;
     --text-light: #6a6f73;
     --bg-light: #f7f9fa;
